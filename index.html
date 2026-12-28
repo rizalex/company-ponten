@@ -1,187 +1,105 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ponten | Cybersecurity, IT and robotics</title>
-<meta name="description" content="Ponten is a startup working in cybersecurity, IT and robotics.">
-<!-- DRAFT: remove the next line when the placeholders are filled in and the site is ready for search engines. -->
-<meta name="robots" content="noindex">
-<meta name="theme-color" content="#ff5a2b">
+<title>Ponten | Keamanan siber, IT, dan robotika</title>
+<meta name="description" content="Ponten adalah startup dari Medan, Sumatera Utara, yang membantu konsumen dan UMKM di bidang keamanan siber dan IT.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="styles.css">
+<script src="menu.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#produk">Langsung ke isi</a>
 
-<!-- DRAFT: remove this notice once no <mark> elements are left on the page. -->
-<p class="draft">Draft. <mark>Highlighted text</mark> is a placeholder waiting for real facts.</p>
-
-<header class="band">
-  <a class="logo" href="#top" id="top">Ponten</a>
-  <nav aria-label="Main">
-    <a href="#services">Services</a>
-    <a href="#together">Why all three</a>
-    <a href="#about">About</a>
-    <a href="#contact">Contact</a>
-  </nav>
+<header class="band" id="atas">
+  <a class="logo" href="#atas">Ponten</a>
+  <nav aria-label="Menu utama"><details class="drop"><summary>Produk</summary><div><a href="#produk">ponten.id</a></div></details><a href="#layanan">Layanan</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></nav>
+  <div class="lang" role="group" aria-label="Bahasa"><a href="index.html" lang="id" hreflang="id" aria-label="Bahasa Indonesia" aria-current="true">ID</a><a href="en/index.html" lang="en" hreflang="en" aria-label="English">EN</a></div>
 </header>
 
-<main id="main">
-<section class="hero band">
+<main>
+<section class="hero">
   <div class="words">
-    <h1>Cybersecurity, IT and robotics from one team</h1>
-    <p>Ponten is a startup that protects systems, keeps them running and builds the machines that depend on them.</p>
-    <p class="actions"><a class="button" href="#contact">Get in touch</a> <a href="#services">See what we do</a></p>
+    <h1>Keamanan siber untuk Anda dan usaha Anda</h1>
+    <p>Ponten adalah startup dari Medan yang membantu konsumen dan UMKM mengamankan dan menjalankan sistem digitalnya.</p>
+    <a class="button" href="#kontak">Hubungi kami</a>
   </div>
-
-  <svg class="scene" viewBox="0 0 640 560" role="img" aria-label="A white robot arm lowers a large yellow padlock in front of a server rack.">
-    <defs>
-      <mask id="m1" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="560"><path d="M508 440 556 196" stroke="#fff" stroke-width="76" stroke-linecap="round"/></mask>
-      <mask id="m2" maskUnits="userSpaceOnUse" x="0" y="0" width="640" height="560"><path d="M556 196 222 96" stroke="#fff" stroke-width="58" stroke-linecap="round"/></mask>
-      <clipPath id="lockclip"><rect x="130" y="286" width="184" height="146" rx="18"/></clipPath>
-    </defs>
-    <circle cx="330" cy="270" r="250" fill="#ff7d4d"/>
-    <!-- floor, drawn wide so it reaches both edges of the screen, then the shadows on it -->
-    <rect x="-4000" y="424" width="8000" height="140" fill="#d9431a"/>
-    <path d="M72 506h258l40-24 62 58H112zM404 510h214l22 30H436z" fill="#b8330f"/>
-    <!-- server rack -->
-    <path d="M330 176l40 22v286l-40 24z" fill="#150719"/>
-    <rect x="72" y="176" width="258" height="332" rx="6" fill="#3d2149"/>
-    <rect x="86" y="190" width="230" height="298" fill="#24102e"/>
-    <g fill="#57356a">
-      <rect x="94" y="198" width="214" height="34"/><rect x="94" y="240" width="214" height="34"/><rect x="94" y="282" width="214" height="34"/><rect x="94" y="324" width="214" height="34"/><rect x="94" y="366" width="214" height="34"/><rect x="94" y="408" width="214" height="34"/><rect x="94" y="450" width="214" height="30"/>
-    </g>
-    <path d="M94 199h214M94 241h214M94 283h214M94 325h214M94 367h214M94 409h214M94 451h214" stroke="#8a62a0" stroke-width="2"/>
-    <path d="M106 215h64M106 257h64M106 465h100M106 425h14" stroke="#24102e" stroke-width="10" stroke-dasharray="4 5"/>
-    <g fill="#ffd93b"><circle cx="292" cy="215" r="5"/><circle cx="292" cy="257" r="5"/><circle cx="292" cy="465" r="5"/></g>
-    <g fill="#fff"><circle cx="274" cy="215" r="5"/><circle cx="274" cy="465" r="5"/></g>
-    <!-- padlock and its shadow on the rack -->
-    <path d="M150 300h180v146a14 14 0 0 1-14 14H164a14 14 0 0 1-14-14z" fill="#150719" opacity=".55"/>
-    <path d="M172 296v-46a50 50 0 0 1 100 0v46" fill="none" stroke="#cfc3d6" stroke-width="26"/>
-    <path d="M165 296v-46a57 57 0 0 1 57-57" fill="none" stroke="#fff" stroke-width="10"/>
-    <g clip-path="url(#lockclip)">
-      <rect x="130" y="286" width="184" height="146" fill="#ffd93b"/>
-      <path d="M262 286h52v146H130v-28h110a22 22 0 0 0 22-22z" fill="#eda616"/>
-      <path d="M130 290h184" stroke="#fff3ad" stroke-width="8"/>
-    </g>
-    <path d="M222 326a20 20 0 0 1 11 37l7 33h-36l7-33a20 20 0 0 1 11-37z" fill="#24102e"/>
-    <!-- arm: base, upper arm, forearm -->
-    <path d="M418 508l18-52h150l18 52z" fill="#fff"/><path d="M530 456h56l18 52h-64z" fill="#d3c6da"/>
-    <rect x="404" y="496" width="214" height="16" rx="3" fill="#24102e"/>
-    <g mask="url(#m1)"><path d="M508 440 556 196" stroke="#fff" stroke-width="76" stroke-linecap="round"/><path d="M536 446 584 202" stroke="#d3c6da" stroke-width="36" stroke-linecap="round"/></g>
-    <path d="M477 414c-26-60-10-150 48-206" fill="none" stroke="#24102e" stroke-width="7"/>
-    <g mask="url(#m2)"><path d="M556 196 222 96" stroke="#fff" stroke-width="58" stroke-linecap="round"/><path d="M550 218 216 118" stroke="#d3c6da" stroke-width="26" stroke-linecap="round"/></g>
-    <path d="M330 113l96 29" stroke="#ff5a2b" stroke-width="12"/>
-    <g fill="#24102e"><circle cx="508" cy="440" r="30"/><circle cx="556" cy="196" r="32"/><circle cx="222" cy="96" r="24"/></g>
-    <g fill="#fff"><circle cx="508" cy="440" r="11"/><circle cx="556" cy="196" r="12"/><circle cx="222" cy="96" r="8"/></g>
-    <!-- gripper -->
-    <rect x="207" y="116" width="30" height="26" fill="#d3c6da"/>
-    <rect x="176" y="138" width="92" height="22" rx="4" fill="#24102e"/>
-    <path d="M178 156h22v36l10 14v14h-18l-14-20zM266 156h-22v36l-10 14v14h18l14-20z" fill="#fff"/>
-    <path d="M266 156h-9v64h-5l14-20z" fill="#d3c6da"/>
-  </svg>
+  <svg preserveAspectRatio="xMidYMid slice" viewBox="0 0 600 420" role="img" aria-label="Bentuk geometris: gembok, rak server, dan lengan robot."><rect width="200" height="420" fill="#111"/><rect x="200" width="200" height="420" fill="#fff"/><rect x="400" width="200" height="420" fill="#00646a"/>
+<path d="M50 210v-50a50 50 0 0 1 100 0v50" fill="none" stroke="#fff" stroke-width="24"/><circle cx="100" cy="280" r="84" fill="#ff8a3d"/><circle cx="100" cy="280" r="22" fill="#111"/>
+<g fill="#111"><rect x="224" y="60" width="152" height="60"/><rect x="224" y="140" width="152" height="60"/><rect x="224" y="220" width="152" height="60"/><rect x="224" y="300" width="152" height="60"/></g><g fill="#ff8a3d"><circle cx="350" cy="90" r="12"/><circle cx="350" cy="170" r="12"/><circle cx="350" cy="250" r="12"/><circle cx="350" cy="330" r="12"/></g>
+<path d="M436 360V210L530 90" fill="none" stroke="#fff" stroke-width="44"/><path d="M400 360h110v60H400z" fill="#111"/><circle cx="436" cy="210" r="36" fill="#ff8a3d"/><path d="M500 60h100v70l-50 50-50-50z" fill="#fff"/></svg>
 </section>
 
-<section id="services" class="band">
-  <h2>What we do</h2>
-  <p class="lead">Three areas of work. The service lists are examples until the real offer is settled.</p>
-
-  <article>
-    <svg viewBox="0 0 320 260" aria-hidden="true" class="lock">
-      <path d="M96 150V96a64 64 0 0 1 128 0v54" fill="none" stroke="#24102e" stroke-width="34"/>
-      <rect x="44" y="130" width="232" height="180" rx="20" fill="#24102e"/><path d="M220 130h36a20 20 0 0 1 20 20v120h-56z" fill="#150719"/>
-      <path d="M160 176a24 24 0 0 1 13 44l9 50h-44l9-50a24 24 0 0 1 13-44z" fill="#ffd93b"/>
-    </svg>
-    <div>
-      <h3>Cybersecurity</h3>
-      <p>Find the weak points in a system before someone else does, close them, and know what to do on the day something still gets through.</p>
-      <ul>
-        <li><mark>Security assessments</mark></li>
-        <li><mark>Access and account protection</mark></li>
-        <li><mark>Monitoring and incident response</mark></li>
-      </ul>
-    </div>
-  </article>
-
-  <article>
-    <svg viewBox="0 0 320 260" aria-hidden="true" class="rack">
-      <rect x="40" y="34" width="240" height="240" rx="6" fill="#57356a"/>
-      <g fill="#fff"><rect x="56" y="50" width="208" height="46"/><rect x="56" y="108" width="208" height="46"/><rect x="56" y="166" width="208" height="46"/><rect x="56" y="224" width="208" height="46"/></g>
-      <g fill="#d3c6da"><path d="M210 50h54v46h-54zM210 108h54v46h-54zM210 166h54v46h-54zM210 224h54v46h-54z"/></g>
-      <path d="M70 73h84M70 131h84M70 189h84M70 247h84" stroke="#24102e" stroke-width="16" stroke-dasharray="6 7"/>
-      <g fill="#ff5a2b"><circle cx="238" cy="73" r="8"/><circle cx="238" cy="131" r="8"/><circle cx="238" cy="189" r="8"/><circle cx="238" cy="247" r="8"/></g>
-    </svg>
-    <div>
-      <h3>IT</h3>
-      <p>Set up the networks, servers and software a business runs on, then keep them updated, backed up and understandable to the people who use them.</p>
-      <ul>
-        <li><mark>Network and server setup</mark></li>
-        <li><mark>Cloud and backup</mark></li>
-        <li><mark>Software and user support</mark></li>
-      </ul>
-    </div>
-  </article>
-
-  <article>
-    <svg viewBox="0 0 320 260" aria-hidden="true" class="grip">
-      <rect x="130" y="-10" width="60" height="60" fill="#fff"/><rect x="164" y="-10" width="26" height="60" fill="#d3c6da"/>
-      <rect x="62" y="44" width="196" height="46" rx="8" fill="#24102e"/>
-      <path d="M68 84h46v70l26 30v30h-40l-32-42zM252 84h-46v70l-26 30v30h40l32-42z" fill="#fff"/><path d="M252 84h-20v84l-12 46 32-42z" fill="#d3c6da"/>
-      <path d="M140 178h40v44h-40z" fill="#ffd93b"/><path d="M166 178h14v44h-14z" fill="#eda616"/>
-      <circle cx="91" cy="67" r="8" fill="#ff5a2b"/><circle cx="229" cy="67" r="8" fill="#ff5a2b"/>
-    </svg>
-    <div>
-      <h3>Robotics</h3>
-      <p>Design and program machines for work that is repetitive, heavy or needs a steady hand, and connect them to the systems already in place.</p>
-      <ul>
-        <li><mark>Automation prototypes</mark></li>
-        <li><mark>Robot programming and integration</mark></li>
-        <li><mark>Sensors and control software</mark></li>
-      </ul>
-    </div>
-  </article>
-</section>
-
-<section id="together" class="band">
-  <h2>A robot is also a computer on your network</h2>
-  <p class="lead">Take one robot arm on a workshop floor. Getting it to move is only the first of three jobs.</p>
-  <dl>
-    <div><dt>It has to do the work</dt><dd>The arm, its gripper, its sensors and the program that moves it safely around people. <b>Robotics</b></dd></div>
-    <div><dt>It has to stay connected</dt><dd>A reliable network, software updates, and a backup of the program for the day the controller fails. <b>IT</b></dd></div>
-    <div><dt>It has to obey only you</dt><dd>Control over who can log in, separation from the office network, and an alert when something changes. <b>Cybersecurity</b></dd></div>
-  </dl>
-</section>
-
-<section id="about" class="band">
-  <h2>About Ponten</h2>
+<section id="produk" class="product band">
+  <h2>Produk</h2>
   <div>
-    <p class="big">Ponten is a young company, and this is its first website.</p>
-    <p><mark>Two or three sentences on why Ponten was started and what it wants to change.</mark></p>
+    <h3>ponten.id</h3>
+    <p class="lead">Alat gratis untuk mengenali penipuan sebelum Anda klik, telepon, atau transfer. Bisa dipakai tanpa membuat akun.</p>
+    <ul><li>Tautan</li><li>Nomor telepon</li><li>Rekening bank</li><li>Kode QRIS</li><li>Tangkapan layar percakapan</li><li>Berita hoaks</li></ul>
+    <a class="button" href="https://ponten.id/" target="_blank" rel="noopener">Buka ponten.id</a>
   </div>
-  <dl>
-    <div><dt>Who we work with</dt><dd><mark>Target customers</mark></dd></div>
-    <div><dt>Founded by</dt><dd><mark>Founder name and background</mark></dd></div>
-    <div><dt>Based in</dt><dd><mark>City, country</mark></dd></div>
-  </dl>
+  <svg viewBox="0 0 400 320" aria-hidden="true"><path d="M0 0h400v230H190l-90 90v-90H0z" fill="#fff"/><path d="M40 52h200M40 92h250" stroke="#111" stroke-width="18"/><path d="M40 160h130" stroke="#00646a" stroke-width="18"/><path d="M40 178h130" stroke="#00646a" stroke-width="5"/><circle cx="310" cy="170" r="78" fill="#ff8a3d"/><path d="M284 150a27 27 0 1 1 40 24c-10 6-13 10-13 20" fill="none" stroke="#111" stroke-width="16"/><rect x="302" y="206" width="17" height="17" fill="#111"/></svg>
 </section>
 
-<section id="contact" class="band">
+<section id="layanan" class="services band">
+  <h2>Layanan</h2>
+  <article>
+    <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#111"/><g fill="none" stroke="#fff" stroke-width="26"><path d="M200 24a126 126 0 1 1-126 126"/><path d="M200 80a70 70 0 1 0 70 70"/></g><circle cx="200" cy="150" r="32" fill="#ff8a3d"/><path d="M61 137h26v26H61z" fill="#ff8a3d"/></svg>
+    <h3>Keamanan siber</h3>
+    <div>
+      <p>Menemukan titik lemah sebelum orang lain menemukannya, menutupnya, dan siap bertindak ketika ada yang tetap lolos.</p>
+      <ul><li>Uji keamanan sistem</li><li>Perlindungan akses dan akun</li><li>Pemantauan dan respons insiden</li></ul>
+    </div>
+  </article>
+  <article>
+    <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#e9e9e9"/><path d="M80 75h240M80 150h240M80 225h240M80 75v150M240 75v150M320 150v75M160 75v75" stroke="#111" stroke-width="10"/><g fill="#111"><path d="M50 45h60v60H50zM130 120h60v60h-60zM290 45h60v60h-60zM210 195h60v60h-60zM50 195h60v60H50z"/></g><g fill="#ff8a3d"><circle cx="160" cy="75" r="30"/><circle cx="320" cy="225" r="30"/></g><g fill="#00646a"><circle cx="240" cy="75" r="30"/><circle cx="80" cy="150" r="30"/><circle cx="240" cy="150" r="30"/></g><g fill="#fff"><circle cx="320" cy="150" r="30"/><circle cx="160" cy="225" r="30"/></g></svg>
+    <h3>IT</h3>
+    <div>
+      <p>Menyiapkan jaringan, server, dan perangkat lunak yang dipakai bisnis, lalu menjaganya tetap mutakhir, tercadangkan, dan mudah dipahami.</p>
+      <ul><li>Jaringan dan server</li><li>Cloud dan cadangan data</li><li>Perangkat lunak dan dukungan pengguna</li></ul>
+    </div>
+  </article>
+  <article>
+    <svg viewBox="0 0 400 300" aria-hidden="true"><rect width="400" height="300" fill="#00646a"/><path d="M0 300a240 240 0 0 1 240-240" fill="none" stroke="#111" stroke-width="30"/><path d="M110 300V190L240 70" fill="none" stroke="#fff" stroke-width="46"/><circle cx="110" cy="190" r="40" fill="#ff8a3d"/><circle cx="110" cy="190" r="12" fill="#111"/><circle cx="240" cy="70" r="34" fill="#111"/><path d="M225 70h30v60h-30z" fill="#fff"/><path d="M190 130h100v26H190zM190 156h26v60h-26zM264 156h26v60h-26z" fill="#111"/><path d="M216 190h48v48h-48z" fill="#ff8a3d"/></svg>
+    <h3>Robotika <span class="soon">Belum tersedia</span></h3>
+    <div>
+      <p>Merancang dan memprogram mesin untuk pekerjaan yang berulang, berat, atau butuh ketelitian, lalu menghubungkannya ke sistem yang sudah ada.</p>
+      <ul><li>Prototipe otomasi</li><li>Pemrograman dan integrasi robot</li><li>Sensor dan perangkat lunak kendali</li></ul>
+    </div>
+  </article>
+</section>
+
+<section id="tentang" class="about band">
+  <h2>Tentang Ponten</h2>
+  <div class="pair">
+    <p>Ponten didirikan untuk mendekatkan keamanan siber kepada penggunanya, meningkatkan nilai bisnis, dan menumbuhkan rasa percaya.</p>
+    <dl>
+      <div><dt>Untuk siapa</dt><dd>Konsumen dan UMKM di Indonesia</dd></div>
+      <div><dt>Lokasi</dt><dd>Medan, Sumatera Utara</dd></div>
+    </dl>
+  </div>
+  <figure class="founder">
+    <img src="assets/founder.jpg" alt="Ilustrasi potret Syafrizal S. Ardiansyah" width="640" height="635">
+    <figcaption>
+      <h3>Syafrizal S. Ardiansyah</h3>
+      <p>Pendiri</p>
+    </figcaption>
+  </figure>
+</section>
+
+<section id="kontak" class="contact band">
   <div>
-    <h2>Tell us what you need to protect, run or build</h2>
-    <p>A few lines are enough: what you have now, what is going wrong or missing, and when you need it.</p>
+    <h2>Apa yang perlu Anda amankan atau jalankan?</h2>
+    <p class="lead">Ceritakan singkat: apa yang ada sekarang, apa yang bermasalah atau belum ada, dan kapan Anda membutuhkannya.</p>
   </div>
   <address>
-    <a class="mail" href="mailto:hello@example.com"><mark>hello@example.com</mark></a>
-    <span>Phone: <mark>phone number</mark></span>
-    <span>Office: <mark>street address</mark></span>
+    <a class="mail" href="mailto:halo@ponten.id">halo@ponten.id</a>
+    <span>Medan, Sumatera Utara</span>
   </address>
 </section>
 </main>
 
-<footer class="band">
-  <span>© 2026 Ponten</span>
-  <a href="#top">Back to top</a>
-</footer>
+<footer class="band"><span>© 2026 Ponten</span><a href="#atas">Kembali ke atas</a></footer>
 </body>
 </html>

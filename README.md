@@ -1,8 +1,8 @@
 # company-ponten
 
-Web profile of the company Ponten.
+Web profile of the company Ponten, in Indonesian (`index.html`) and English (`en/index.html`).
 
-A single static page: `index.html`, `styles.css` and `assets/`. There is no build step, no JavaScript and no request to any other site.
+Static pages with one stylesheet, `styles.css`, a small script for the product menu, `menu.js`, and `assets/`. There is no build step and the pages load nothing from other sites. A change to the text has to be made in both languages.
 
 ## Run it locally
 
@@ -14,20 +14,11 @@ python3 -m http.server 8000
 
 Then go to http://localhost:8000.
 
-## Before it goes live
+## Editing
 
-Every unconfirmed fact on the page sits in a `<mark>` element, which shows as yellow highlighted text. Replace the text and remove the `<mark>` tags:
-
-- Services listed under cybersecurity, IT and robotics
-- Why Ponten was started
-- Target customers
-- Founder name and background
-- City and country
-- Email address (also in the `mailto:` link), phone number and office address
-
-When none are left, delete the draft notice at the top of the page, the sentence under "What we do" that calls the lists examples, and the `noindex` line in the `<head>`.
-
-This repository is public, so only add details that may be published.
+- Robotics carries a "not yet available" label (`.soon`). Remove it in both languages when the service opens.
+- The contact email appears twice per page, in the text and in the `mailto:` link.
+- This repository is public, so only add details that may be published.
 
 ## Licences
 
