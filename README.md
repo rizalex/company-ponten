@@ -2,7 +2,7 @@
 
 Web profile of the company Ponten, in Indonesian (`index.html`) and English (`en/index.html`).
 
-**Website:** https://company.ponten.id
+**Website:** https://kantor.ponten.id
 
 Static pages with one stylesheet, `styles.css`, a small script for the product menu, `menu.js`, and `assets/`. There is no build step and the pages load nothing from other sites. A change to the text has to be made in both languages.
 
